@@ -5,7 +5,7 @@
  * 1. Coloque o arquivo HTML dentro da pasta slides/.
  * 2. Troque o status da aula anterior de "current" para "published".
  * 3. Adicione a nova aula antes do cartão "Próxima aula".
- * 4. Defina status: "current" para destacar a aula mais recente.
+ * 4. Defina status: "published" para destacar a aula mais recente.
  * 5. Atualize updatedAt e currentId.
  */
 window.PORTAL_CONFIG = {
@@ -14,8 +14,8 @@ window.PORTAL_CONFIG = {
   course: "Curso Subsequente de Música",
   institution: "IFPB — Campus João Pessoa",
   professor: "Prof. Raimundo Carvalho",
-  updatedAt: "10 de novembro de 2026",
-  currentId: "scratch-aula-1"
+  updatedAt: "30 de novembro de 2026",
+  currentId: "mit-app-inventor"
 };
 
 window.AULAS = [
@@ -101,25 +101,23 @@ window.AULAS = [
     slideCount: 45,
     icon: "S",
     status: "current",
-    href: "slides/Bloco_III_Aula_1_Computacao_Criativa_Scratch.html",
-    materials: [
-      {
-        label: "Guia do professor",
-        href: "materiais/bloco-3-aula-1/Guia_do_Professor_Aula_1_Computacao_Criativa_Scratch.docx"
-      },
-      {
-        label: "Atividade guiada",
-        href: "materiais/bloco-3-aula-1/Atividade_Aula_1_Meu_Primeiro_Instrumento_Animado.docx"
-      },
-      {
-        label: "Projeto Scratch",
-        href: "materiais/bloco-3-aula-1/Meu_Primeiro_Instrumento_Animado.sb3"
-      }
-    ]
+    href: "slides/Bloco_III_Aula_1_Computacao_Criativa_Scratch.html"
+  },
+  {
+    id: "mit-app-inventor",
+    number: 8,
+    date: "Próxima aula",
+    title: "MIT App Inventor: Festival de Sons",
+    description: "Crie um aplicativo musical com botões e sons, teste no celular e gere um APK para Android.",
+    topics: ["App Inventor", "Programação em blocos", "Música", "APK"],
+    slideCount: 11,
+    icon: "♫",
+    status: "current",
+    href: "slides/MIT_App_Inventor_Festival_de_Sons.html"
   },
   {
     id: "proxima-aula",
-    number: 8,
+    number: 9,
     date: "Próxima semana",
     title: "Próxima aula",
     description: "O novo material aparecerá aqui assim que estiver pronto, mantendo todo o conteúdo do período em um só lugar.",
